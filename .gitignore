@@ -1,0 +1,8 @@
+# F1 Veri önbelleği
+f1_cache/
+# Python dosyaları
+__pycache__/
+*.py[cod]
+# Sanal ortam
+.venv/
+venv/
